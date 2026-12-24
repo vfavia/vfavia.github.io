@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Victoria Favia</title>
+<meta name="robots" content="noindex">
+<script>
+/* Links from the old site: /3/ was the projects page and /2/ the about page. */
+var p=location.pathname.replace(/\/+$/,'');
+location.replace('/'+location.search+(p==='/3'?'#work':p==='/2'?'#about':''));
+</script>
+</head>
+<body><p><a href="/">Go to my site</a></p></body>
+</html>
